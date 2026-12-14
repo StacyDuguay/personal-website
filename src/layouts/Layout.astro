@@ -13,9 +13,11 @@ import Footer from '../components/Footer.astro';
         <meta name="generator" content={Astro.generator} />
         <title>Astro</title>
     </head>
-    <body class="flex flex-col min-h-screen">
+    <body class="m-0 flex flex-col min-h-screen">
         <Header />
-        <slot class="flex-grow" />
-        <Footer />
+        <main class="flex-1">    
+            <slot /> 
+        </main>
+        <Footer class="" />
     </body>
 </html>
