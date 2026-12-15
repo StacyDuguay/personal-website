@@ -1,11 +1,13 @@
 ---
 import "../styles/global.css";
+import ThemeToggle from "./ThemeToggle.astro";
 ---
 
-<header>
-    <ul class="flex items-center justify-center space-x-4 px-10 py-4">
+<header class="flex items-center justify-center bg-slate-100 shadow-md">
+    <ul class="flex items-center justify-center space-x-4 px-4 py-4">
         <li class="text-lg text-red-600 hover:text-blue-600"><a href="/">Home</a></li>
         <li class="text-lg text-red-600 hover:text-blue-600"><a href="/about">About</a></li>
         <li class="text-lg text-red-600 hover:text-blue-600"><a href="/contact">Contact</a></li>
     </ul>
+    <ThemeToggle />
 </header>
